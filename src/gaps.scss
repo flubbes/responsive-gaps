@@ -1,4 +1,4 @@
-@import 'globals';
+@use 'globals' as *;
 
 @mixin gap-top() {
     margin-top: 10px;
